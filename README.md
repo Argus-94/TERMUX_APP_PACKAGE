@@ -1,3 +1,13 @@
+## Описание · Опис · Description
+
+**Русский.** Это репозиторий кандидатных пакетных конвейеров Termux-среды для приватного рантайма AI Builder (`com.karat.aibuilder`, aarch64) — не стоковый Termux. Кандидатные сборки (make, gh, git, curl, wget, Python, Node.js/npm, OpenJDK 17, CMake/Ninja) проходят проверяемые сборки и аудиты в CI, но это **доказательства, а не production**: production-фид заблокирован, GitHub Pages не включён, установка и запуск на Android не квалифицированы (NOT_RUN). Не используйте пакеты из устаревшего пула репозитория как доверенный источник.
+
+**Українська.** Це репозиторій кандидатних пакетних конвеєрів середовища Termux для приватного рантайму AI Builder (`com.karat.aibuilder`, aarch64) — не стоковий Termux. Кандидатні збірки (make, gh, git, curl, wget, Python, Node.js/npm, OpenJDK 17, CMake/Ninja) проходять перевірювані збірки та аудити в CI, але це **докази, а не production**: production-стрім заблоковано, GitHub Pages не ввімкнено, встановлення й запуск на Android не кваліфіковано (NOT_RUN). Не використовуйте пакети із застарілого пулу репозиторію як довірене джерело.
+
+**English.** This repository holds candidate package pipelines for the private AI Builder runtime Termux environment (`com.karat.aibuilder`, aarch64) — not stock Termux. Candidate builds (make, gh, git, curl, wget, Python, Node.js/npm, OpenJDK 17, CMake/Ninja) pass verifiable CI builds and audits, but this is **evidence, not production**: the production feed is blocked, GitHub Pages is disabled, and Android install/runtime qualification is NOT_RUN. Do not treat the legacy package pool in this repo as a trusted source.
+
+---
+
 # TERMUX_APP_PACKAGE
 
 Candidate package pipelines for the private AI Builder Android runtime (`com.karat.aibuilder`, `aarch64`), not stock Termux.
